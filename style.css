@@ -1,0 +1,257 @@
+*{
+    padding: 0px;
+    margin: 0px;
+   box-sizing: border-box;
+}
+
+header{
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    z-index: 999;
+    padding: 10px 5%;
+    align-items: center;
+
+}
+
+nav .dropdown{
+    display: flex;
+    list-style: none;
+}
+
+.dropdown li{
+    padding: 0px 10px;
+}
+
+.toggleBTN{
+    display: none;
+
+}
+
+.headerdiv{
+    display: flex;
+}
+
+.headerdiv .left{
+    width: 80%;
+    background-color: black;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left:50px;
+
+}
+
+.left .content,.left img{
+   width: 50%;
+}
+
+.left button{
+    padding: 0px 30px;
+    background-color: orange;
+    color: white; 
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.form{
+    background-color: white;
+    box-shadow: 0 0 5px black;
+    padding: 50px 5%;
+    position: absolute;
+    top: 85%;
+    left:15%;
+    width: 50%;
+    border-radius: 10px;
+ align-items: center;
+}
+
+.form button{
+    background-color: orange;
+    width: 15%;
+padding: 0px 0px ;
+}
+
+.form form{
+    display: flex;
+    justify-content:space-around ;
+    flex-wrap: wrap;
+}
+
+.form input{
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.headerdiv .right{
+    width: 20%;
+    background-color: orange;
+}   
+
+section{
+    padding: 20vh;
+    text-align: center;
+}
+
+.heading h1{
+    font-size: 50px;
+}
+
+.heading h1:nth-child(2){
+    color: orange;
+}
+
+.heading button{
+    color: white;
+ padding:10px 20px ;
+ background-color: orange;
+ border-radius: 30px;
+ border: none;
+ text-transform: uppercase;
+ margin: 10px 0px;
+}
+
+.heading button:nth-child(1){
+    background-color: black;
+}
+
+.jobcardcontainer{
+    padding: 10px 15%;
+    margin-top: 30px;
+}
+
+.jobcards{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 200px;
+    background-color: rgba(0,0,0,0.9);
+    color: white;
+    padding: 90px 30px 50px 30px;
+    height: 250px;
+    position: relative;
+    text-transform: uppercase;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
+.card a{
+    position: absolute;
+    bottom: 15px;
+    left:   50px;
+    color: yellow;
+    text-decoration: none;
+}
+
+.jobcardcontainer button{
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+  margin-top:30px;
+  border: none;
+}
+
+article{
+    display: flex;
+}
+
+article div{
+    width: 50%;
+    background-color: orange;
+    color: white;
+    padding: 80px 5% 50px 12%;
+}
+
+article img{
+    width: 50%;
+    height: 400px;
+}
+
+article h1{
+    font-size: 50px;
+}
+
+article p{
+    padding: 50px 0px;
+}
+
+article button{
+    background-color: black;
+    color: white;
+    padding: 20px 30px;
+    border: none;
+}
+
+@media (max-width:768px){
+    nav .dropdown{
+        display: none;
+        position: fixed;
+        top: 50px;
+        left: 0px;
+        width: 100%;
+        text-align: center;
+        background-color: rgba(0,0,0.0.9);
+        color: orange;
+        font-size: 20px;
+    }
+    
+    .toggleBTN{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    
+.left .content,.left img{
+    width: 100%;
+ }
+
+ .form{
+    background-color: red;
+    padding: 50px 0px;
+    position: absolute;
+    top: 100%;
+    left:10%;
+    width: 80%;
+    padding: 0px 50px;
+}
+
+.form button{
+    background-color: orange;
+    width: 35%;
+padding: 0px 0px ;
+}
+ 
+.form input{
+    height: 20px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin:5px 10px;
+}
+    
+
+section{
+    padding: 20vh 0px;
+}
+
+article img,article div{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+article{
+    display: flex;
+    flex-wrap: wrap;
+}
+}
